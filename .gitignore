@@ -1,0 +1,11 @@
+# Segredos e dados (NUNCA envie para o GitHub)
+.env
+data/*.db
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
